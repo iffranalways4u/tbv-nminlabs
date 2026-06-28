@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="RtlHardcoded"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <TextView
+        android:id="@+id/meetingHourTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:fontFamily="@font/assistant_bold"
+        android:gravity="right"
+        android:minWidth="75dp"
+        android:textColor="@color/gray_dark"
+        android:textSize="18sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="8:00pm"/>
+
+    <TextView
+        android:id="@+id/meetingProgramTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/assistant_bold"
+        android:gravity="right"
+        android:textColor="@color/accent"
+        android:textSize="22sp"
+        app:layout_constraintLeft_toLeftOf="@id/meetingHourTextView"
+        app:layout_constraintRight_toRightOf="@id/meetingHourTextView"
+        app:layout_constraintTop_toBottomOf="@id/meetingHourTextView"
+        tools:text="AA"/>
+
+    <TextView
+        android:id="@+id/meetingDistanceTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="right"
+        android:textAppearance="@style/TbvDescription"
+        app:layout_constraintLeft_toLeftOf="@id/meetingProgramTextView"
+        app:layout_constraintRight_toRightOf="@id/meetingProgramTextView"
+        app:layout_constraintTop_toBottomOf="@id/meetingProgramTextView"
+        tools:text="1.0 mi"/>
+
+    <TextView
+        android:id="@+id/meetingVirtualTextView"
+        android:visibility="gone"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="right"
+        android:textAppearance="@style/TbvDescription"
+        android:textColor="@color/aquamarine"
+        app:layout_constraintLeft_toLeftOf="@id/meetingDistanceTextView"
+        app:layout_constraintRight_toRightOf="@id/meetingDistanceTextView"
+        app:layout_constraintTop_toBottomOf="@id/meetingDistanceTextView"
+        android:text="@string/meeting_virtual"/>
+
+    <TextView
+        android:id="@+id/meetingNameTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:textAppearance="@style/TbvDescription.Big.SemiBold"
+        app:layout_constraintBaseline_toBaselineOf="@id/meetingHourTextView"
+        app:layout_constraintLeft_toRightOf="@id/meetingHourTextView"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:text="Friday Night Light"/>
+
+    <TextView
+        android:id="@+id/meetingDateTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textAppearance="@style/TbvDescription"
+        app:layout_constraintLeft_toLeftOf="@id/meetingNameTextView"
+        app:layout_constraintRight_toRightOf="@id/meetingNameTextView"
+        app:layout_constraintTop_toBottomOf="@id/meetingNameTextView"
+        tools:text="Friday, June 21, 8:00pm"/>
+
+    <TextView
+        android:id="@+id/meetingAddressTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textAppearance="@style/TbvDescription"
+        app:layout_constraintLeft_toLeftOf="@id/meetingDateTextView"
+        app:layout_constraintRight_toRightOf="@id/meetingDateTextView"
+        app:layout_constraintTop_toBottomOf="@id/meetingDateTextView"
+        tools:text="23 Garden S, Cambridge, MA"/>
+
+    <TextView
+        android:id="@+id/meetingStatusHintTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="@string/status_title"
+        android:textAppearance="@style/TbvDescription"
+        android:visibility="gone"
+        app:layout_constraintLeft_toLeftOf="@id/meetingAddressTextView"
+        app:layout_constraintRight_toLeftOf="@id/meetingStatusTextView"
+        app:layout_constraintTop_toBottomOf="@id/meetingAddressTextView"/>
+
+    <TextView
+        android:id="@+id/meetingStatusTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TbvDescription"
+        android:textColor="@color/aquamarine"
+        android:visibility="gone"
+        app:layout_constraintLeft_toRightOf="@id/meetingStatusHintTextView"
+        app:layout_constraintRight_toRightOf="@id/meetingAddressTextView"
+        app:layout_constraintTop_toTopOf="@id/meetingStatusHintTextView"
+        tools:text="@string/status_title_verified"/>
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/meetingInformationBarrier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="meetingAddressTextView, meetingStatusHintTextView"/>
+
+    <TextView
+        android:id="@+id/meetingMoreDetailsTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="15dp"
+        android:layout_marginTop="4dp"
+        android:text="@string/meetings_more_details"
+        android:textAppearance="@style/TbvDescription"
+        android:textColor="@color/accent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="@id/meetingNameTextView"
+        app:layout_constraintRight_toRightOf="@id/meetingNameTextView"
+        app:layout_constraintTop_toBottomOf="@id/meetingInformationBarrier"/>
+
+    <FrameLayout
+        android:id="@+id/disabledOverlay"
+        android:visibility="gone"
+        android:layout_height="0dp"
+        android:layout_width="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:background="@android:color/white"
+        android:alpha="0.7"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

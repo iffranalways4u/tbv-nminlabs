@@ -1,0 +1,63 @@
+query UserQuery {
+  me {
+    firstName
+    lastName
+    phone
+    photoUrl
+    address {
+      street
+      city
+      state
+      postalCode
+    }
+    sobrietyDate
+    sobrietyDateType
+    daysSober
+    meetingsAttended
+    unverifiedMeetings
+    meetingsRequiredPerMonth
+    organization {
+        id
+        name
+        logoUrl
+    }
+    weeklyAttendanceCountByStatus {
+        mon {
+            pendingCount
+            unverifiedCount
+            verifiedCount
+        }
+        tue {
+            pendingCount
+            unverifiedCount
+            verifiedCount
+        }
+        wed {
+            pendingCount
+            unverifiedCount
+            verifiedCount
+        }
+        thu {
+            pendingCount
+            unverifiedCount
+            verifiedCount
+        }
+        fri {
+            pendingCount
+            unverifiedCount
+            verifiedCount
+        }
+        sat {
+            pendingCount
+            unverifiedCount
+            verifiedCount
+        }
+        sun {
+            pendingCount
+            unverifiedCount
+            verifiedCount
+        }
+    }
+
+  }
+}

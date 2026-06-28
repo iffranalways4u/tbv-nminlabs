@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/meetingRoot"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    tools:ignore="RtlHardcoded">
+
+    <TextView
+        android:id="@+id/nearestMeetingTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@color/accent_darkest"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="@string/home_nearest_meeting_title"
+        android:textAppearance="@style/TbvDescription.Big.SemiBold"
+        android:textColor="@android:color/white"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <include
+        android:id="@+id/layoutMeetingInformation"
+        layout="@layout/layout_meeting_information"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/meetingCheckInButton"
+        app:layout_constraintTop_toBottomOf="@id/nearestMeetingTextView"/>
+
+    <TextView
+        android:id="@+id/meetingCheckInButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="8dp"
+        android:drawableTop="@drawable/ic_check_in"
+        android:text="@string/global_check_in"
+        android:textAppearance="@style/TbvHint"
+        android:textSize="12sp"
+        android:drawablePadding="2dp"
+        app:layout_constraintBottom_toBottomOf="@id/layoutMeetingInformation"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/layoutMeetingInformation"/>
+
+    <View
+        android:id="@+id/personalInformationDivider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/accent_darkest"
+        app:layout_constraintLeft_toLeftOf="@id/meetingCheckInButton"
+        app:layout_constraintRight_toRightOf="@id/meetingCheckInButton"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

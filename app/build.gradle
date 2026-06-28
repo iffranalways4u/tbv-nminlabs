@@ -1,0 +1,186 @@
+buildscript {
+    ext {
+        version_leak_canary = "1.6.1"
+        version_dagger = "2.41"
+        version_apollo = "2.5.11"
+        version_chuck = "3.5.2"
+        version_ktlint = "0.43.2"
+        version_glide = "4.13.1"
+        version_mockito = "4.0.0"
+        version_mockito_inline = "4.3.1"
+    }
+
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+            allowInsecureProtocol true
+            url 'http://oss.sonatype.org/content/repositories/snapshots'
+        }
+    }
+    dependencies {
+        classpath "com.apollographql.apollo:apollo-gradle-plugin:$version_apollo"
+        classpath 'com.google.gms:google-services:4.3.10'
+        classpath 'com.google.firebase:firebase-crashlytics-gradle:2.8.1'
+    }
+}
+
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+//apply plugin: 'kotlin-android-extensions'
+apply plugin: 'kotlin-parcelize'
+apply plugin: 'kotlin-kapt'
+apply plugin: 'com.apollographql.apollo'
+apply plugin: 'com.google.gms.google-services'
+apply plugin: 'com.google.firebase.crashlytics'
+apply plugin: 'com.google.firebase.firebase-perf'
+
+// If code style check fails do not try to make a build
+apply from: 'lint.gradle'
+//preBuild.dependsOn ktlint
+
+/*androidExtensions {
+    experimental = true
+}*/
+
+android {
+    compileSdkVersion 34
+    defaultConfig {
+        applicationId "com.tbv.totalrecovery"
+        minSdkVersion 23
+        targetSdkVersion 34
+        versionCode 310
+        versionName "1.0.21"
+
+        multiDexEnabled true
+        vectorDrawables.useSupportLibrary = true
+    }
+    buildTypes {
+        release {
+            // debug signing config is set for easier testing - CI should set the production one
+            signingConfig signingConfigs.debug
+
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    buildFeatures {
+        viewBinding true
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    flavorDimensions "default"
+    productFlavors {
+        dev {
+            dimension "default"
+            buildConfigField "String", "GRAPHQL_BASE", "\"https://v2tdlby42d.execute-api.us-east-1.amazonaws.com/staging/graphql\""
+            buildConfigField "boolean", "MOCK_LOCATION_ALLOWED", "true"
+            buildConfigField "boolean", "LOGCAT_ENABLED", "true"
+            buildConfigField "boolean", "CRASHLYTICS_ENABLED", "false"
+            buildConfigField "boolean", "PERFORMANCE_MONITORING_ENABLED", "false"
+            buildConfigField "boolean", "ANALYTICS_ENABLED", "false"
+        }
+
+        staging {
+            dimension "default"
+            buildConfigField "String", "GRAPHQL_BASE", "\"https://v2tdlby42d.execute-api.us-east-1.amazonaws.com/staging/graphql\""
+            buildConfigField "boolean", "MOCK_LOCATION_ALLOWED", "true"
+            buildConfigField "boolean", "LOGCAT_ENABLED", "true"
+            buildConfigField "boolean", "CRASHLYTICS_ENABLED", "true"
+            buildConfigField "boolean", "PERFORMANCE_MONITORING_ENABLED", "true"
+            buildConfigField "boolean", "ANALYTICS_ENABLED", "true"
+        }
+
+        prod {
+            dimension "default"
+            buildConfigField "String", "GRAPHQL_BASE", "\"https://cuk6tq9mvk.execute-api.us-east-1.amazonaws.com/production/graphql\""
+            buildConfigField "boolean", "MOCK_LOCATION_ALLOWED", "false"
+            buildConfigField "boolean", "LOGCAT_ENABLED", "false"
+            buildConfigField "boolean", "CRASHLYTICS_ENABLED", "true"
+            buildConfigField "boolean", "PERFORMANCE_MONITORING_ENABLED", "true"
+            buildConfigField "boolean", "ANALYTICS_ENABLED", "true"
+        }
+    }
+    // TODO: Turn this off and fix layout issues
+    lintOptions {
+        abortOnError false
+    }
+}
+
+apollo {
+    customTypeMapping['ISODateTime'] = "org.threeten.bp.LocalDateTime"
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8:$kotlin_version"
+    implementation 'androidx.appcompat:appcompat:1.4.1'
+    implementation 'com.google.android.material:material:1.5.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.3'
+    implementation 'androidx.multidex:multidex:2.0.1'
+
+    //Firebase
+    implementation platform('com.google.firebase:firebase-bom:29.2.1')
+    implementation "com.google.firebase:firebase-core"
+    implementation "com.google.firebase:firebase-perf:"
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-storage'
+    implementation 'com.firebaseui:firebase-ui-storage:8.0.0'
+    implementation 'com.google.firebase:firebase-auth-ktx'
+    implementation 'com.google.firebase:firebase-crashlytics'
+    implementation 'com.google.firebase:firebase-analytics'
+
+    //Google maps
+    implementation "com.google.android.gms:play-services-maps:18.0.2"
+    implementation "com.google.android.gms:play-services-location:19.0.1"
+    implementation 'com.google.maps.android:android-maps-utils:2.2.6'
+
+    //Biometrics Prompt
+    implementation 'androidx.biometric:biometric:1.1.0'
+
+    //Dependency Injection
+    implementation "com.google.dagger:dagger:$version_dagger"
+    kapt "com.google.dagger:dagger-compiler:$version_dagger"
+
+    //Reactive programming
+    implementation "io.reactivex.rxjava2:rxkotlin:2.4.0"
+    implementation 'io.reactivex.rxjava2:rxandroid:2.1.1'
+
+    //Serialization
+    implementation 'com.google.code.gson:gson:2.9.0'
+
+    //Networking
+    implementation "com.apollographql.apollo:apollo-runtime:$version_apollo"
+    implementation "com.apollographql.apollo:apollo-http-cache:$version_apollo"
+    implementation "com.apollographql.apollo:apollo-rx2-support:$version_apollo"
+
+    //Networking logs
+    debugImplementation "com.github.chuckerteam.chucker:library:$version_chuck"
+    releaseImplementation "com.github.chuckerteam.chucker:library-no-op:$version_chuck"
+
+    //Image Loader
+    implementation "com.github.bumptech.glide:glide:$version_glide"
+    kapt "com.github.bumptech.glide:compiler:$version_glide"
+
+    //Logs
+    implementation 'com.jakewharton.timber:timber:5.0.1'
+
+    //Code style
+    ktlint "com.pinterest:ktlint:$version_ktlint"
+
+    //Date API
+    implementation 'com.jakewharton.threetenabp:threetenabp:1.3.1'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation "org.mockito.kotlin:mockito-kotlin:$version_mockito"
+    testImplementation "org.mockito:mockito-inline:$version_mockito_inline"
+    testImplementation "org.robolectric:robolectric:4.7.3"
+    testImplementation "com.github.chuckerteam.chucker:library-no-op:$version_chuck"
+    testImplementation ('org.threeten:threetenbp:1.5.2') {
+        exclude group:'com.jakewharton.threetenabp', module:'threetenabp'
+    }
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/noMeetingsImage"
+        android:layout_width="79dp"
+        android:layout_height="79dp"
+        app:layout_constraintBottom_toTopOf="@id/noMeetingsTitle"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:srcCompat="@drawable/ic_meeting"/>
+
+    <TextView
+        android:id="@+id/noMeetingsTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginTop="31dp"
+        android:gravity="center"
+        android:text="@string/meetings_empty_favorites_meetings_title"
+        android:textAppearance="@style/TbvTitle"
+        app:layout_constraintBottom_toTopOf="@id/noMeetingsDescription"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/noMeetingsImage"/>
+
+    <TextView
+        android:id="@+id/noMeetingsDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/meetings_empty_favorite_meetings_description"
+        android:textAppearance="@style/TbvDescription"
+        app:layout_constraintBottom_toTopOf="@id/searchMeetingsButton"
+        app:layout_constraintLeft_toLeftOf="@id/noMeetingsTitle"
+        app:layout_constraintRight_toRightOf="@id/noMeetingsTitle"
+        app:layout_constraintTop_toBottomOf="@id/noMeetingsTitle"/>
+
+    <Button
+        android:id="@+id/searchMeetingsButton"
+        style="@style/TbvRoundedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="31dp"
+        android:text="@string/meetings_search_meetings"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/noMeetingsDescription"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

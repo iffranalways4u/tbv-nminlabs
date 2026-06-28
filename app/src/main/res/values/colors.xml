@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_light">#80ade6</color>
+    <color name="accent">#2378d6</color>
+    <color name="accent_dark">#1C60AB</color>
+    <color name="accent_darkest">#365271</color>
+
+    <color name="aquamarine">#4fe9b3</color>
+    <color name="aquamarine_light">#804fe9b3</color>
+
+    <color name="gray_dark">#283845</color>
+    <color name="black_almost_transparent">#1e000000</color>
+    <color name="black_semi_transparent">#30000000</color>
+
+    <color name="gray_charcoal">#424242</color>
+    <color name="gray">#757575</color>
+    <color name="silver">#BDBDBD</color>
+    <color name="whisper">#EEEEEE</color>
+
+    <color name="red_indian_light">#DD7D7D</color>
+    <color name="red_indian">#D45D5D</color>
+    <color name="red_indian_dark">#AA4A4A</color>
+
+    <color name="purple_mobster">#5F5073</color>
+
+    <color name="color_na_program">#835ADE</color>
+    <color name="color_aa_program">#FA5498</color>
+    <color name="color_sr_program">#F6C548</color>
+
+    <color name="color_y12_program">#361877</color>
+    <color name="color_rr_program">#e90765</color>
+    <color name="color_cr_program">#a17508</color>
+
+    <color name="secondary_orange">#FA7B46</color>
+</resources>

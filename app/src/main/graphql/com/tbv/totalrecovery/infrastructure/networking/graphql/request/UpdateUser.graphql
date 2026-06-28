@@ -1,0 +1,7 @@
+mutation UpdateUser($input: UserUpdateInput!) {
+    updateUser(input: $input) {
+        email
+        sobrietyDate
+        photoUrl
+    }
+}

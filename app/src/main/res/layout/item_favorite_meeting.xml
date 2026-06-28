@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/meetingRoot"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    tools:ignore="RtlHardcoded">
+
+    <include
+        android:id="@+id/layoutMeetingInformation"
+        layout="@layout/layout_meeting_information"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/meetingRemoveButton"/>
+
+    <ImageView
+        android:id="@+id/meetingRemoveButton"
+        android:layout_width="29dp"
+        android:layout_height="29dp"
+        android:layout_marginRight="16dp"
+        app:layout_constraintBottom_toBottomOf="@id/layoutMeetingInformation"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/layoutMeetingInformation"
+        app:srcCompat="@drawable/ic_star_filled"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "956954975465",
+    "firebase_url": "https://tbv-prod.firebaseio.com",
+    "project_id": "tbv-prod",
+    "storage_bucket": "tbv-prod.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956954975465:android:1511d8dd28ba3952",
+        "android_client_info": {
+          "package_name": "com.tbv.totalrecovery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "956954975465-o3ai2p5ft00lhl08tphl9skots9ho1eb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqA_KTZJIx08XTebAV5weR4zDcvcb6G6Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "956954975465-o3ai2p5ft00lhl08tphl9skots9ho1eb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "956954975465-vfor6va4lqi3b8tg07evr86ji4j000e9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.tbv.TotalRecovery"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

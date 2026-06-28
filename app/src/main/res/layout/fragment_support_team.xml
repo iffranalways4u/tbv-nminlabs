@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/supportTeamTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginTop="31dp"
+        android:text="@string/support_team_title"
+        android:textAppearance="@style/TbvTitle"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <TextView
+        android:id="@+id/supportTeamDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/support_team_description"
+        android:textAppearance="@style/TbvDescription"
+        app:layout_constraintLeft_toLeftOf="@id/supportTeamTitle"
+        app:layout_constraintRight_toRightOf="@id/supportTeamTitle"
+        app:layout_constraintTop_toBottomOf="@id/supportTeamTitle"/>
+
+    <ImageView
+        android:id="@+id/supportTeamImage"
+        android:layout_width="130dp"
+        android:layout_height="100dp"
+        app:layout_constraintBottom_toTopOf="@id/supportTeamAddSupportButton"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/supportTeamDescription"
+        app:srcCompat="@drawable/ic_support"
+        tools:ignore="ContentDescription"/>
+
+    <Button
+        android:id="@+id/supportTeamAddSupportButton"
+        style="@style/TbvRoundedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginBottom="5dp"
+        android:text="@string/support_team_add_support"
+        app:layout_constraintBottom_toTopOf="@id/supportTeamSkipButton"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        tools:ignore="ContentDescription"/>
+
+    <Button
+        android:id="@+id/supportTeamSkipButton"
+        style="@style/TbvBorderlessButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="@string/global_skip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

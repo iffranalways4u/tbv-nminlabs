@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:ignore="RtlHardcoded"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <ImageView
+        android:id="@+id/mondayImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/ic_unchecked"/>
+
+    <TextView
+        android:id="@+id/mondayTextView"
+        style="@style/TbvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/monday"
+        app:layout_constraintLeft_toLeftOf="@id/mondayImageView"
+        app:layout_constraintTop_toBottomOf="@id/mondayImageView"/>
+
+    <ImageView
+        android:id="@+id/tuesdayImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        app:layout_constraintLeft_toRightOf="@id/mondayImageView"
+        app:layout_constraintTop_toTopOf="@id/mondayImageView"
+        app:srcCompat="@drawable/ic_unchecked"/>
+
+    <TextView
+        android:id="@+id/tuesdayTextView"
+        style="@style/TbvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/tuesday"
+        app:layout_constraintLeft_toLeftOf="@id/tuesdayImageView"
+        app:layout_constraintTop_toBottomOf="@id/tuesdayImageView"/>
+
+    <ImageView
+        android:id="@+id/wednesdayImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        app:layout_constraintLeft_toRightOf="@id/tuesdayImageView"
+        app:layout_constraintTop_toTopOf="@id/tuesdayImageView"
+        app:srcCompat="@drawable/ic_unchecked"/>
+
+    <TextView
+        android:id="@+id/wednesdayTextView"
+        style="@style/TbvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/wednesday"
+        app:layout_constraintLeft_toLeftOf="@id/wednesdayImageView"
+        app:layout_constraintTop_toBottomOf="@id/wednesdayImageView"/>
+
+    <ImageView
+        android:id="@+id/thursdayImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        app:layout_constraintLeft_toRightOf="@id/wednesdayImageView"
+        app:layout_constraintTop_toTopOf="@id/wednesdayImageView"
+        app:srcCompat="@drawable/ic_unchecked"/>
+
+    <TextView
+        android:id="@+id/thursdayTextView"
+        style="@style/TbvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/thursday"
+        app:layout_constraintLeft_toLeftOf="@id/thursdayImageView"
+        app:layout_constraintTop_toBottomOf="@id/thursdayImageView"/>
+
+    <ImageView
+        android:id="@+id/fridayImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        app:layout_constraintLeft_toRightOf="@id/thursdayImageView"
+        app:layout_constraintTop_toTopOf="@id/thursdayImageView"
+        app:srcCompat="@drawable/ic_unchecked"/>
+
+    <TextView
+        android:id="@+id/fridayTextView"
+        style="@style/TbvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/friday"
+        app:layout_constraintLeft_toLeftOf="@id/fridayImageView"
+        app:layout_constraintTop_toBottomOf="@id/fridayImageView"/>
+
+    <ImageView
+        android:id="@+id/saturdayImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        app:layout_constraintLeft_toRightOf="@id/fridayImageView"
+        app:layout_constraintTop_toTopOf="@id/fridayImageView"
+        app:srcCompat="@drawable/ic_unchecked"/>
+
+    <TextView
+        android:id="@+id/saturdayTextView"
+        style="@style/TbvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/saturday"
+        app:layout_constraintLeft_toLeftOf="@id/saturdayImageView"
+        app:layout_constraintTop_toBottomOf="@id/saturdayImageView"/>
+
+    <ImageView
+        android:id="@+id/sundayImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        app:layout_constraintLeft_toRightOf="@id/saturdayImageView"
+        app:layout_constraintTop_toTopOf="@id/saturdayImageView"
+        app:srcCompat="@drawable/ic_unchecked"/>
+
+    <TextView
+        android:id="@+id/sundayTextView"
+        style="@style/TbvDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/sunday"
+        app:layout_constraintLeft_toLeftOf="@id/sundayImageView"
+        app:layout_constraintTop_toBottomOf="@id/sundayImageView"/>
+</merge>

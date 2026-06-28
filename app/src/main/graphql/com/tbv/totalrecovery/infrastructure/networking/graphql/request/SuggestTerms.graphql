@@ -1,0 +1,10 @@
+query SuggestTermsQuery($input: SuggestTermsInput!) {
+  suggestTerms(input: $input) {
+    term
+    type
+    location {
+      lat
+      lng
+    }
+  }
+}

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/nearbyMeetingsRoot"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusableInTouchMode="true"
+    tools:ignore="RtlHardcoded">
+
+    <TextView
+        android:id="@+id/filterButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:text="@string/nearby_meetings_filter"
+        android:textAppearance="@style/TbvToolbarTitle"
+        android:textColor="@color/accent"
+        app:layout_constraintBottom_toBottomOf="@id/searchView"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="@id/searchView"/>
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/searchView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="8dp"
+        app:iconifiedByDefault="false"
+        app:layout_constraintLeft_toRightOf="@id/filterButton"
+        app:layout_constraintRight_toLeftOf="@id/searchViewCancelButton"
+        app:layout_constraintRight_toRightOf="parent"
+        app:queryBackground="@android:color/transparent"
+        app:queryHint="@string/nearby_meetings_title"/>
+
+    <TextView
+        android:id="@+id/searchViewCancelButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="8dp"
+        android:text="@string/global_cancel"
+        android:textAppearance="@style/TbvToolbarTitle"
+        android:textColor="@color/accent"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/searchView"
+        app:layout_constraintRight_toLeftOf="@id/rightButtonsBarrier"
+        app:layout_constraintTop_toTopOf="@id/searchView"/>
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/rightButtonsBarrier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="left"
+        app:constraint_referenced_ids="mapButton, listButton"/>
+
+    <TextView
+        android:id="@+id/mapButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:text="@string/nearby_meetings_map"
+        android:textAppearance="@style/TbvToolbarTitle"
+        android:textColor="@color/accent"
+        app:layout_constraintBottom_toBottomOf="@id/searchView"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/searchView"/>
+
+    <TextView
+        android:id="@+id/listButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:text="@string/nearby_meetings_list"
+        android:textAppearance="@style/TbvToolbarTitle"
+        android:textColor="@color/accent"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/searchView"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/searchView"/>
+
+    <LinearLayout
+        android:id="@+id/contentTopBarrier"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/searchView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <View
+            android:id="@+id/searchDivider"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/whisper" />
+
+        <include
+            android:id="@+id/filterActiveView"
+            layout="@layout/item_search_filters_active"
+            android:visibility="gone" />
+    </LinearLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/mapRoot"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/contentTopBarrier">
+
+        <fragment
+            android:id="@+id/mapFragment"
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/meetingOverlayRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/white"
+            android:visibility="gone"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:listitem="@layout/item_search_meeting"/>
+
+        <ImageView
+            android:id="@+id/overlayCloseButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="@id/meetingOverlayRecyclerView"
+            app:srcCompat="@drawable/ic_cancel_black"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefreshLayout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/contentTopBarrier">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/nearbyMeetingsRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_search_meeting"/>
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/suggestionsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@android:color/white"
+        android:visibility="gone"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/contentTopBarrier"
+        tools:listitem="@layout/item_suggestion"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

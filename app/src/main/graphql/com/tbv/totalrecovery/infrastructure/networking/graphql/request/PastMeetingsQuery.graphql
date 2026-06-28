@@ -1,0 +1,37 @@
+query PastMeetingsQuery($input: PastAttendanceInput!) {
+  pastAttendance(input: $input) {
+    id
+    checkIn
+    meeting {
+      id
+      name
+      address {
+        street
+        city
+        state
+        postalCode
+      }
+      nextMeeting
+      timeZoneId
+      durationMinutes
+      location {
+        lat
+        lng
+        radius
+      }
+      program
+      allowsVirtual
+      virtualUrl
+      isDemoMeeting
+      meetingPassword
+      temporarilySuspended
+      notes
+    }
+    notes
+    rating
+    validation {
+      status
+      invalidReasons
+    }
+  }
+}

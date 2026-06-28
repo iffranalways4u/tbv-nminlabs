@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <include
+        layout="@layout/toolbar"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp">
+
+            <include
+                android:id="@+id/layout_meeting_information"
+                layout="@layout/layout_meeting_information"/>
+
+            <Button
+                android:id="@+id/checkInButton"
+                style="@style/TbvRoundedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/global_check_in"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/layout_meeting_information"/>
+
+            <TextView
+                android:id="@+id/buttonHintTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/checkInButton"
+                app:layout_constraintRight_toRightOf="@id/checkInButton"
+                app:layout_constraintTop_toBottomOf="@id/checkInButton"
+                tools:text="@string/meeting_details_too_far_away_hint"/>
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/checkInBarrier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="buttonHintTextView, layout_meeting_information"/>
+
+            <View
+                android:id="@+id/meetingInformationDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/checkInBarrier"
+                app:layout_constraintRight_toRightOf="@id/checkInBarrier"
+                app:layout_constraintTop_toBottomOf="@id/checkInBarrier"/>
+
+            <fragment
+                android:id="@+id/mapFragment"
+                android:name="com.tbv.totalrecovery.ui.view.ScrollableMapFragment"
+                android:layout_width="0dp"
+                android:layout_height="130dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintLeft_toLeftOf="@id/meetingInformationDivider"
+                app:layout_constraintRight_toRightOf="@id/meetingInformationDivider"
+                app:layout_constraintTop_toBottomOf="@id/meetingInformationDivider"/>
+
+            <ImageView
+                android:id="@+id/mapButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                app:layout_constraintBottom_toBottomOf="@id/mapFragment"
+                app:layout_constraintRight_toRightOf="@id/mapFragment"
+                app:srcCompat="@drawable/ic_expand_map"/>
+
+            <Button
+                android:id="@+id/getDirectionsButton"
+                style="@style/TbvRoundedButton.Secondary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/meeting_details_get_directions"
+                app:layout_constraintLeft_toLeftOf="@id/mapFragment"
+                app:layout_constraintRight_toRightOf="@id/mapFragment"
+                app:layout_constraintTop_toBottomOf="@id/mapFragment"/>
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/mapBarrier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="mapFragment, getDirectionsButton"/>
+
+            <View
+                android:id="@+id/mapDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/mapFragment"
+                app:layout_constraintRight_toRightOf="@id/mapFragment"
+                app:layout_constraintTop_toBottomOf="@id/mapBarrier"/>
+
+            <TextView
+                android:id="@+id/attendanceStatusTitleTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/assistant_bold"
+                android:text="@string/meeting_details_attendance_status_title"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/mapDivider"
+                app:layout_constraintRight_toRightOf="@id/mapDivider"
+                app:layout_constraintTop_toBottomOf="@id/mapDivider"/>
+
+            <TextView
+                android:id="@+id/attendanceStatusHintTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/status_title"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/attendanceStatusTitleTextView"
+                app:layout_constraintRight_toLeftOf="@id/attendanceStatusTextView"
+                app:layout_constraintTop_toBottomOf="@id/attendanceStatusTitleTextView"/>
+
+            <TextView
+                android:id="@+id/attendanceStatusTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TbvDescription"
+                android:textColor="@color/aquamarine"
+                app:layout_constraintLeft_toRightOf="@id/attendanceStatusHintTextView"
+                app:layout_constraintRight_toRightOf="@id/attendanceStatusTitleTextView"
+                app:layout_constraintTop_toTopOf="@id/attendanceStatusHintTextView"
+                tools:text="@string/status_title_verified"/>
+
+            <TextView
+                android:id="@+id/attendanceStatusReasonTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/attendanceStatusTitleTextView"
+                app:layout_constraintRight_toRightOf="@id/attendanceStatusTitleTextView"
+                app:layout_constraintTop_toBottomOf="@id/attendanceStatusHintTextView"
+                tools:text="@string/status_reason_verified"/>
+
+            <View
+                android:id="@+id/statusDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/attendanceStatusTitleTextView"
+                app:layout_constraintRight_toRightOf="@id/attendanceStatusTitleTextView"
+                app:layout_constraintTop_toBottomOf="@id/attendanceStatusReasonTextView"/>
+
+            <androidx.constraintlayout.widget.Group
+                android:id="@+id/statusGroup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:constraint_referenced_ids="attendanceStatusTitleTextView,attendanceStatusHintTextView,
+                attendanceStatusTextView, attendanceStatusReasonTextView, statusDivider"/>
+
+            <TextView
+                android:id="@+id/yourRatingTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/assistant_bold"
+                android:text="@string/meeting_details_your_rating"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/statusDivider"
+                app:layout_constraintRight_toRightOf="@id/statusDivider"
+                app:layout_constraintTop_toBottomOf="@id/statusDivider"/>
+
+            <com.tbv.totalrecovery.ui.view.RatingView
+                android:id="@+id/ratingView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:layout_constraintLeft_toLeftOf="@id/yourRatingTextView"
+                app:layout_constraintRight_toRightOf="@id/yourRatingTextView"
+                app:layout_constraintTop_toBottomOf="@id/yourRatingTextView"
+                app:rating_editable="false"/>
+
+            <View
+                android:id="@+id/ratingDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/ratingView"
+                app:layout_constraintRight_toRightOf="@id/ratingView"
+                app:layout_constraintTop_toBottomOf="@id/ratingView"/>
+
+            <androidx.constraintlayout.widget.Group
+                android:id="@+id/ratingGroup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:constraint_referenced_ids="yourRatingTextView, ratingView, ratingDivider"/>
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/notesBarrier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="statusDivider, ratingDivider"/>
+
+            <TextView
+                android:id="@+id/yourNotesTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/assistant_bold"
+                android:text="@string/meeting_details_your_note"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/mapDivider"
+                app:layout_constraintRight_toRightOf="@id/mapDivider"
+                app:layout_constraintTop_toBottomOf="@id/notesBarrier"/>
+
+            <TextView
+                android:id="@+id/notesTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/yourNotesTextView"
+                app:layout_constraintRight_toRightOf="@id/yourNotesTextView"
+                app:layout_constraintTop_toBottomOf="@id/yourNotesTextView"
+                tools:text="Multiline text"/>
+
+            <View
+                android:id="@+id/notesDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/notesTextView"
+                app:layout_constraintRight_toRightOf="@id/notesTextView"
+                app:layout_constraintTop_toBottomOf="@id/notesTextView"/>
+
+            <androidx.constraintlayout.widget.Group
+                android:id="@+id/notesGroup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:constraint_referenced_ids="yourNotesTextView, notesTextView, notesDivider"/>
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/programBarrier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="statusDivider, notesDivider"/>
+
+            <TextView
+                android:id="@+id/meetingProgramTitleTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/assistant_bold"
+                android:text="@string/meeting_details_program"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/mapDivider"
+                app:layout_constraintRight_toRightOf="@id/mapDivider"
+                app:layout_constraintTop_toBottomOf="@id/programBarrier"/>
+
+            <TextView
+                android:id="@+id/meetingDetailProgramTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textAppearance="@style/TbvDescription"
+                app:layout_constraintLeft_toLeftOf="@id/meetingProgramTitleTextView"
+                app:layout_constraintRight_toRightOf="@id/meetingProgramTitleTextView"
+                app:layout_constraintTop_toBottomOf="@id/meetingProgramTitleTextView"
+                tools:text="Alcoholics Anonymous"/>
+
+            <View
+                android:id="@+id/programDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/meetingDetailProgramTextView"
+                app:layout_constraintRight_toRightOf="@id/meetingDetailProgramTextView"
+                app:layout_constraintTop_toBottomOf="@id/meetingDetailProgramTextView"/>
+
+            <Button
+                android:id="@+id/addToFavoritesButton"
+                style="@style/TbvBorderlessButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="?attr/selectableItemBackground"
+                android:drawablePadding="8dp"
+                android:drawableStart="@drawable/ic_star_unfilled_blue"
+                android:gravity="start|center_vertical"
+                android:text="@string/global_add_to_favorites"
+                android:textSize="14sp"
+                app:layout_constraintLeft_toLeftOf="@id/programDivider"
+                app:layout_constraintRight_toRightOf="@id/programDivider"
+                app:layout_constraintTop_toBottomOf="@id/programDivider"/>
+
+            <Button
+                android:id="@+id/removeFromFavoritesButton"
+                style="@style/TbvBorderlessButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="?attr/selectableItemBackground"
+                android:drawablePadding="8dp"
+                android:drawableStart="@drawable/ic_star_filled"
+                android:gravity="start|center_vertical"
+                android:text="@string/global_remove_from_favorites"
+                android:textSize="14sp"
+                android:visibility="gone"
+                app:layout_constraintLeft_toLeftOf="@id/programDivider"
+                app:layout_constraintRight_toRightOf="@id/programDivider"
+                app:layout_constraintTop_toBottomOf="@id/programDivider" />
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/favButtonsBarrier"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="addToFavoritesButton, removeFromFavoritesButton" />
+
+            <Button
+                android:id="@+id/addToCalendarButton"
+                style="@style/TbvBorderlessButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="?attr/selectableItemBackground"
+                android:drawablePadding="8dp"
+                android:drawableStart="@drawable/ic_add_meeting"
+                android:gravity="start|center_vertical"
+                android:text="@string/global_add_to_calendar"
+                android:textSize="14sp"
+                app:layout_constraintLeft_toLeftOf="@id/programDivider"
+                app:layout_constraintRight_toRightOf="@id/favButtonsBarrier"
+                app:layout_constraintTop_toBottomOf="@id/favButtonsBarrier" />
+
+            <Button
+                android:id="@+id/reportProblemButton"
+                style="@style/TbvBorderlessButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:background="?attr/selectableItemBackground"
+                android:drawablePadding="8dp"
+                android:drawableStart="@drawable/ic_warning"
+                android:gravity="start|center_vertical"
+                android:text="@string/meeting_details_report_problem"
+                android:textSize="14sp"
+                app:layout_constraintLeft_toLeftOf="@id/programDivider"
+                app:layout_constraintRight_toRightOf="@id/addToCalendarButton"
+                app:layout_constraintTop_toBottomOf="@id/addToCalendarButton"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <include
+        layout="@layout/progress_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

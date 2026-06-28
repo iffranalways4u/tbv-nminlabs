@@ -1,0 +1,11 @@
+query SupportContactsQuery {
+  me {
+    supportContacts {
+      id
+      firstName
+      lastName
+      phone
+      isEditable
+    }
+  }
+}

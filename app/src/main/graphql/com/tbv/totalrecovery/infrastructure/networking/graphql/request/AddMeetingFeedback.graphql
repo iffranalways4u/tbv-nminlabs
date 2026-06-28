@@ -1,0 +1,5 @@
+mutation AddMeetingFeedback($input: MeetingFeedbackInput!) {
+  addMeetingFeedback(input: $input) {
+    id
+  }
+}

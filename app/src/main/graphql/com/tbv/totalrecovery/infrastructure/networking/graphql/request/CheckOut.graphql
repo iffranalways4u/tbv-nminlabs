@@ -1,0 +1,5 @@
+mutation CheckOut($input: CheckOutMeetingInput!) {
+  checkOut(input: $input) {
+    id
+  }
+}

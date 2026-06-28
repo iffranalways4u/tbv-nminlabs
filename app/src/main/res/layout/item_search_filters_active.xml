@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+             android:background="@color/accent_darkest"
+             android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView
+            android:id="@+id/nearestMeetingTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:background="@color/accent_darkest"
+            android:gravity="center"
+            android:text="@string/home_filters_active_title"
+            android:textAppearance="@style/TbvDescription.Big.SemiBold"
+            android:textColor="@android:color/white"/>
+</FrameLayout>

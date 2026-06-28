@@ -1,0 +1,5 @@
+mutation CreateMeeting($input: MeetingCreateInput!) {
+    createMeeting(input: $input) {
+        id
+    }
+}

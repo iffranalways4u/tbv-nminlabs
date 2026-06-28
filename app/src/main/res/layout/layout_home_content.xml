@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="16dp"
+    tools:ignore="RtlHardcoded, ContentDescription">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/meetingsRequiredRoot"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="52dp"
+        android:layout_marginRight="38dp"
+        android:layout_marginTop="40dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/unverifiedMeetingsRoot"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/meetingsRequiredImage"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            app:layout_constraintLeft_toLeftOf="@id/meetingsRequiredHintTextView"
+            app:layout_constraintRight_toRightOf="@id/meetingsRequiredHintTextView"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_meeting"/>
+
+        <TextView
+            android:id="@+id/meetingsRequiredTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/home_data_default"
+            android:textAppearance="@style/TbvTitle.Big"
+            app:layout_constraintLeft_toLeftOf="@id/meetingsRequiredImage"
+            app:layout_constraintRight_toRightOf="@id/meetingsRequiredImage"
+            app:layout_constraintTop_toBottomOf="@id/meetingsRequiredImage"/>
+
+        <TextView
+            android:id="@+id/meetingsRequiredHintTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/home_meetings_required_hint"
+            android:textAppearance="@style/TbvHint"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/meetingsRequiredTextView"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/unverifiedMeetingsRoot"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="52dp"
+            app:layout_constraintLeft_toRightOf="@id/meetingsRequiredRoot"
+            app:layout_constraintRight_toLeftOf="@id/meetingsAttendedRoot"
+            app:layout_constraintTop_toTopOf="@id/meetingsRequiredRoot">
+
+        <ImageView
+                android:id="@+id/unfilledTrophyImage"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:scaleType="centerInside"
+                app:layout_constraintLeft_toLeftOf="@id/unverifiedMeetingsHintTextView"
+                app:layout_constraintRight_toRightOf="@id/unverifiedMeetingsHintTextView"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/ic_pending_unverified"/>
+
+        <TextView
+                android:id="@+id/unverifiedMeetingsTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/home_data_default"
+                android:textAppearance="@style/TbvTitle.Big"
+                app:layout_constraintLeft_toLeftOf="@id/unfilledTrophyImage"
+                app:layout_constraintRight_toRightOf="@id/unfilledTrophyImage"
+                app:layout_constraintTop_toBottomOf="@id/unfilledTrophyImage"/>
+
+        <TextView
+                android:id="@+id/unverifiedMeetingsHintTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/home_meetings_unverified_hint"
+                android:textAppearance="@style/TbvHint"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/unverifiedMeetingsTextView"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/meetingsAttendedRoot"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="52dp"
+        app:layout_constraintLeft_toRightOf="@id/unverifiedMeetingsRoot"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/meetingsRequiredRoot">
+
+        <ImageView
+            android:id="@+id/trophyImage"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            app:layout_constraintLeft_toLeftOf="@id/meetingsAttendedHintTextView"
+            app:layout_constraintRight_toRightOf="@id/meetingsAttendedHintTextView"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_trophy"/>
+
+        <TextView
+            android:id="@+id/meetingsAttendedTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/home_data_default"
+            android:textAppearance="@style/TbvTitle.Big"
+            app:layout_constraintLeft_toLeftOf="@id/trophyImage"
+            app:layout_constraintRight_toRightOf="@id/trophyImage"
+            app:layout_constraintTop_toBottomOf="@id/trophyImage"/>
+
+        <TextView
+            android:id="@+id/meetingsAttendedHintTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/home_meetings_attended_hint"
+            android:textAppearance="@style/TbvHint"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/meetingsAttendedTextView"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/meetingsAttendedWeekHintTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:text="@string/home_week_progress"
+        android:textAppearance="@style/TbvHint"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/meetingsAttendedRoot"/>
+
+    <com.tbv.totalrecovery.ui.view.WeekProgressView
+        android:id="@+id/weekProgressView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/meetingsAttendedWeekHintTextView"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

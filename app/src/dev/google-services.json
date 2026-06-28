@@ -1,0 +1,42 @@
+{
+  "project_info": {
+    "project_number": "363843638963",
+    "firebase_url": "https://tbv-staging.firebaseio.com",
+    "project_id": "tbv-staging",
+    "storage_bucket": "tbv-staging.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363843638963:android:1511d8dd28ba3952",
+        "android_client_info": {
+          "package_name": "com.tbv.totalrecovery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "363843638963-prje2nburnji5celu7bqtjfp2n0l2iel.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQ48R3ip2GkaSDPZWNmHvdU1cGw98FUVE"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 1,
+          "other_platform_oauth_client": []
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

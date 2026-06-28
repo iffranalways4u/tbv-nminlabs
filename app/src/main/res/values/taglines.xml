@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="taglines">
+        <item>One day at a time.</item>
+        <item>Progress, not perfection.</item>
+        <item>The disease is progressive. So is recovery.</item>
+        <item>Small steps forward are still steps.</item>
+        <item>Recovery doesn’t happen overnight.</item>
+        <item>Easy does it.</item>
+        <item>Pick yourself back up – you’ve got this.</item>
+        <item>Each day may not be good, but there’s good in every day.</item>
+        <item>Mistakes are proof that you’re trying.</item>
+        <item>If you find a path with no obstacles, it probably doesn’t lead anywhere.</item>
+        <item>There’s no progress without struggle.</item>
+        <item>Never let a stumble in the road be the end of the journey.</item>
+        <item>Your struggle is part of your story.</item>
+        <item>Good things come to those who work their asses off and never give up.</item>
+        <item>If Plan A didn’t work, the alphabet has 25 more letters.</item>
+        <item>I am not what happened to me. I am what I choose to become.</item>
+        <item>A smooth sea never made a good sailor.</item>
+    </string-array>
+</resources>

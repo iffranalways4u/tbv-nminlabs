@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <include
+        layout="@layout/toolbar"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <ScrollView
+        android:id="@+id/filtersScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/scrollViewDivider"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/programTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginTop="20dp"
+                android:text="@string/filters_program"
+                android:textAppearance="@style/TbvInput.Semibold"
+                app:layout_constraintTop_toTopOf="parent"/>
+
+            <LinearLayout
+                android:id="@+id/programsLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                app:layout_constraintLeft_toLeftOf="@id/programTextView"
+                app:layout_constraintRight_toRightOf="@id/programTextView"
+                app:layout_constraintTop_toBottomOf="@id/programTextView"/>
+
+            <View
+                android:id="@+id/programDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/programsLayout"
+                app:layout_constraintRight_toRightOf="@id/programsLayout"
+                app:layout_constraintTop_toBottomOf="@id/programsLayout"/>
+
+            <TextView
+                android:id="@+id/dayOfWeekTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/filters_day_of_week"
+                android:textAppearance="@style/TbvInput.Semibold"
+                app:layout_constraintLeft_toLeftOf="@id/programDivider"
+                app:layout_constraintRight_toRightOf="@id/programDivider"
+                app:layout_constraintTop_toBottomOf="@id/programDivider"/>
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/dayOfWeekTabLayout"
+                style="@style/TbVTabLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:layout_constraintLeft_toLeftOf="@id/dayOfWeekTextView"
+                app:layout_constraintRight_toRightOf="@id/dayOfWeekTextView"
+                app:layout_constraintTop_toBottomOf="@id/dayOfWeekTextView"/>
+
+            <View
+                android:id="@+id/dayOfWeekDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/dayOfWeekTabLayout"
+                app:layout_constraintRight_toRightOf="@id/dayOfWeekTabLayout"
+                app:layout_constraintTop_toBottomOf="@id/dayOfWeekTabLayout"/>
+
+            <TextView
+                android:id="@+id/timeOfDayTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/filters_time_of_day"
+                android:textAppearance="@style/TbvInput.Semibold"
+                app:layout_constraintLeft_toLeftOf="@id/dayOfWeekDivider"
+                app:layout_constraintRight_toRightOf="@id/dayOfWeekDivider"
+                app:layout_constraintTop_toBottomOf="@id/dayOfWeekDivider"/>
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/timeOfDayTabLayout"
+                style="@style/TbVTabLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:layout_constraintLeft_toLeftOf="@id/timeOfDayTextView"
+                app:layout_constraintRight_toRightOf="@id/timeOfDayTextView"
+                app:layout_constraintTop_toBottomOf="@id/timeOfDayTextView"/>
+
+            <View
+                android:id="@+id/distanceDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/timeOfDayTabLayout"
+                app:layout_constraintRight_toRightOf="@id/timeOfDayTabLayout"
+                app:layout_constraintTop_toBottomOf="@id/timeOfDayTabLayout"/>
+
+            <TextView
+                android:id="@+id/distanceTextView"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/filters_distance"
+                android:textAppearance="@style/TbvInput.Semibold"
+                app:layout_constraintLeft_toLeftOf="@id/distanceDivider"
+                app:layout_constraintRight_toRightOf="@id/distanceDivider"
+                app:layout_constraintTop_toBottomOf="@id/distanceDivider"/>
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/distanceTabLayout"
+                style="@style/TbVTabLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:layout_constraintLeft_toLeftOf="@id/distanceTextView"
+                app:layout_constraintRight_toRightOf="@id/distanceTextView"
+                app:layout_constraintTop_toBottomOf="@id/distanceTextView"/>
+
+            <View
+                android:id="@+id/moreDivider"
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:background="@color/whisper"
+                app:layout_constraintLeft_toLeftOf="@id/distanceTabLayout"
+                app:layout_constraintRight_toRightOf="@id/distanceTabLayout"
+                app:layout_constraintTop_toBottomOf="@id/distanceTabLayout"/>
+
+            <TextView
+                android:id="@+id/moreTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginTop="20dp"
+                android:text="@string/filters_more"
+                android:textAppearance="@style/TbvInput.Semibold"
+                app:layout_constraintLeft_toLeftOf="@id/moreDivider"
+                app:layout_constraintRight_toRightOf="@id/moreDivider"
+                app:layout_constraintTop_toBottomOf="@id/moreDivider"/>
+
+            <LinearLayout
+                android:id="@+id/moreLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                app:layout_constraintLeft_toLeftOf="@id/moreTextView"
+                app:layout_constraintRight_toRightOf="@id/moreTextView"
+                app:layout_constraintTop_toBottomOf="@id/moreTextView">
+                <CheckBox
+                    android:id="@+id/includeVirtualCheckbox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/filters_includes_virtual"/>
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+
+    <View
+        android:id="@+id/scrollViewDivider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="20dp"
+        android:background="@color/whisper"
+        app:layout_constraintBottom_toTopOf="@id/applyFilterButton"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"/>
+
+    <Button
+        android:id="@+id/applyFilterButton"
+        style="@style/TbvRoundedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="@string/filters_apply"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

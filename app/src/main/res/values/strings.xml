@@ -1,0 +1,374 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name" translatable="false">TBV</string>
+
+    <string name="global_skip">Skip</string>
+    <string name="global_done">Done</string>
+    <string name="global_add_note">Add a note</string>
+    <string name="global_cancel">Cancel</string>
+    <string name="global_network_error">Please verify your internet connection</string>
+    <string name="global_too_many_requests">Too many attempts, try again later</string>
+    <string name="global_add_to_favorites">Add to favorites</string>
+    <string name="global_remove_from_favorites">Remove from favorites</string>
+    <string name="global_add_to_calendar">Add to calendar</string>
+    <string name="global_check_in">Check in</string>
+    <string name="global_biometrics_cancelled">Biometric authentication has been cancelled. Please try again later</string>
+
+    <!--Landing-->
+    <string name="landing_title">TBV\nTrust but verify</string>
+    <string name="landing_login">Log In</string>
+    <string name="landing_screen_1_title">Small Changes, Big Results</string>
+    <string name="landing_screen_1_description">TBV provides accountability &amp; connectivity on your recovery path</string>
+    <string name="landing_screen_2_title">Trust through technology</string>
+    <string name="landing_screen_2_description">Verified attendance accuracy for both the individual and the device</string>
+    <string name="landing_screen_3_title">New routines, New Results</string>
+    <string name="landing_screen_3_description">TBV &amp; your support team help keep you on track</string>
+    <string name="landing_screen_4_title">Build relationship through the recovery community</string>
+    <string name="landing_screen_4_description">TBV makes it easy to find a meeting anytime &amp; anywhere</string>
+    <string name="landing_signup">Don\'t have an account? Request Access</string>
+
+    <!--EULA-->
+    <string name="eula_button_agree">I Agree</string>
+
+    <!--Login-->
+    <string name="login_title">Log In</string>
+    <string name="login_email">Email Address</string>
+    <string name="login_password">Password</string>
+    <string name="login_email_invalid">Invalid email address</string>
+    <string name="login_email_not_found">User does not exist</string>
+    <string name="login_password_incorrect">Incorrect password</string>
+
+    <!--Forgot Password-->
+    <string name="login_forgot_password">Forgot password</string>
+    <string name="forgot_password_title">Reset password</string>
+    <string name="forgot_password_description">If you\'ve forgotten your password, we can send you an e-mail with instructions on how to reset it. Please enter the e-mail you use to sign into TBV and tap Submit</string>
+    <string name="forgot_password_button">Submit</string>
+    <string name="forgot_password_email_error">Invalid email address</string>
+
+    <!--Sobriety Date-->
+    <string name="sobriety_date_title">When is your clean/sober date?</string>
+    <string name="sobriety_date_description">This is so TBV can help you track the number of days that you’ve been clean or sober.</string>
+    <string name="sobriety_date_hint">Clean/Sober birthday</string>
+    <string name="sobriety_date_option_sober">Sober</string>
+    <string name="sobriety_date_option_clean">Clean</string>
+    <string name="sobriety_date_option_clean_andsober">Clean &amp; Sober</string>
+
+    <!--Support Team-->
+    <string name="support_team_title">Add support team</string>
+    <string name="support_team_description">We recommend adding your support team for when you need immediate help. This is optional and can be added later in the app.</string>
+    <string name="support_team_add_support">Add support</string>
+
+    <!--Invite Support Team-->
+    <string name="invite_support_team_toolbar_title">Support Team</string>
+    <string name="invite_support_team_title">Invite your support team</string>
+    <string name="invite_support_team_description">Your haven\'t added any members to your support team yet. Get started by inviting people from your contacts.</string>
+    <string name="invite_support_team_invite_contacts">Invite contacts</string>
+    <string name="contact_full_name">%s %s</string>
+    <string name="invite_support_team_required">You must add at least 2 support contacts to proceed.</string>
+
+    <!--Location Permissions-->
+    <string name="location_permissions_title">Turn on your location services</string>
+    <string name="location_permissions_description">We need to access your location to allow you to check in to meetings, provide validation for TBV, and trust within your support network. </string>
+    <string name="location_permissions_allow">Allow access</string>
+    <string name="location_permissions_allow_positive">Allow</string>
+
+    <!--Profile Photo-->
+    <string name="profile_photo_add_title">Add a profile photo</string>
+    <string name="profile_photo_edit_title">Edit profile photo</string>
+    <string name="profile_photo_description">This helps TBV verify your identity when you check into meetings. Make sure your photo clearly shows your face. </string>
+    <string name="profile_photo_add_button">Add a profile photo</string>
+    <string name="profile_photo_edit_button">Edit profile photo</string>
+    <string name="profile_photo_capture">Take New Photo</string>
+    <string name="profile_photo_gallery_picker">Choose From Gallery</string>
+
+    <!--Thank You-->
+    <string name="thank_you_title">Thank you</string>
+    <string name="thank_you_description">This photo will be added to your profile and shared with TBV and meeting attendees.</string>
+    <string name="thank_you_finish">Finish</string>
+
+    <!--Home-->
+    <string name="home_welcome">Welcome, \n%s</string>
+    <string name="home_meetings_required_hint">Meetings target per month</string>
+    <string name="home_meetings_attended_hint">Verified meetings this month</string>
+    <string name="home_meetings_unverified_hint">Unverified meetings this month</string>
+    <string name="home_week_progress">Verified meetings this week</string>
+    <string name="home_data_default" translatable="false">0</string>
+    <string name="home_nearest_meeting_title">There is a meeting starting near you</string>
+    <string name="home_filters_active_title">Filters are currently being applied</string>
+    <string name="home_nearest_meeting_check_in">Check in now</string>
+    <string name="home_sober_date_tagline">%d days sober today! Keep up the great work!</string>
+    <string name="home_clean_date_tagline">%d days clean today! Keep up the great work!</string>
+    <string name="home_clean_and_sober_date_tagline">%d days clean and sober today! Keep up the great work!</string>
+
+    <!--Verified Attended Meetings-->
+    <string name="verified_attended_meetings_title">Verified Meetings</string>
+
+    <!--Meetings-->
+    <string name="meetings_title">Your Meetings</string>
+    <string name="meetings_empty_favorites_meetings_title">You have no favorite meetings</string>
+    <string name="meetings_empty_favorite_meetings_description">Find nearby meetings by going to Search</string>
+    <string name="meetings_search_meetings">Search meetings</string>
+    <string name="meetings_empty_past_meetings_title">You have no attended meetings</string>
+    <string name="meetings_empty_past_meetings_description">Find and keep track of meetings you attended by going to Search</string>
+    <string name="meetings_remove">Remove</string>
+    <string name="meetings_address">%s, %s, %s</string>
+    <string name="meetings_miles">%.1f mi</string>
+    <string name="meetings_feet">%.0f ft</string>
+    <string name="meetings_favorites_tab">Favorites</string>
+    <string name="meetings_past_tab">Attended</string>
+    <string name="meetings_more_details">More details</string>
+    <string name="meeting_virtual">+ Virtual</string>
+    <string name="meeting_suspended">Temporarily Unavailable</string>
+
+    <string name="meeting_notes_title">Meeting Notes</string>
+    <string name="meeting_notes_message">This meeting may require you to enter a password when joining. If the notes below include a password, please copy it to your clipboard before proceeding to the virtual meeting and paste it when prompted.</string>
+    <string name="meeting_notes_continue">Continue</string>
+
+    <!--Meeting Details-->
+    <string name="meeting_details_title">Meeting details</string>
+    <string name="meeting_details_get_directions">Get directions</string>
+    <string name="meeting_details_attendance_status_title">Meeting Attendance</string>
+    <string name="meeting_details_your_rating">Your rating</string>
+    <string name="meeting_details_your_note">Your note</string>
+    <string name="meeting_details_program">Program</string>
+    <string name="meeting_details_check_in_hint">Welcome to %s, check in to get started.</string>
+    <string name="meeting_details_already_checked_in_hint">You are checked in for another meeting. To check into this meeting, you must check out from the previous meeting.</string>
+    <string name="meeting_details_too_far_away_hint">In order to check in and out of meetings, you must be at the meeting location.\n\nIf you think there might be a problem with the location we have on file for this meeting, tap \"I\'m at the Meeting\" to proceed.</string>
+    <string name="meeting_details_too_far_away_at_meeting_button">I\'m at the Meeting</string>
+    <string name="meeting_details_too_early_hint">It is too early to check in. Meeting starts in %s.</string>
+    <string name="meeting_details_too_late_hint">Your meeting has started.</string>
+    <string name="meeting_details_add_meeting_hint">To check into this meeting, add it to your meetings and head over to the "Meetings" tab.</string>
+    <string name="meeting_details_you_cant_check_in_title">You can\'t check in to this meeting</string>
+    <string name="meeting_details_meeting_added_title">Meeting added</string>
+    <string name="meeting_details_add_to_favorites_error">We found an issue while adding to favorites. Please try again later</string>
+    <string name="meeting_details_remove_from_favorites_error">We found an issue while removing from favorites. Please try again later</string>
+    <string name="meeting_details_report_problem">Report a problem</string>
+
+    <!--Check In-->
+    <string name="check_in_checkin_you_in" tools:ignore="TypographyEllipsis">Checkin you in...</string>
+    <string name="check_in_notification_title">Your Next Meeting</string>
+    <string name="check_in_notification_description">Looks like you\'ve arrived to %s. Tap to check in.</string>
+    <string name="check_in_error">We found an issue while doing the check in. Please try again later</string>
+    <string name="check_in_virtual_dialog_title">Attend Virtually</string>
+    <string name="check_in_virtual_dialog_message">You\'re not currently at the meeting location, but this meeting allows you to attend virtually via video call. Once you check in, you will be redirected to the video call for this meeting. To get credit for attending, don\'t forget to come back and check out when the meeting ends.</string>
+    <string name="check_in_virtual_dialog_button_check_in">Check In</string>
+    <string name="check_in_virtual_dialog_password_note">NOTE: This meeeting is password protected. When prompted, enter the password: %s</string>
+    <string name="check_in_go_to_virtual_meeting">Go to Virtual Meeting</string>
+
+    <!--Authentication-->
+    <string name="biometric_authentication_title">Biometric Authentication</string>
+    <string name="biometric_authentication_description">Please authenticate in order to verify your identity</string>
+    <string name="photo_authentication_title">Photo Authentication</string>
+    <string name="photo_authentication_description">Please authenticate in order to verify your identity. Make sure your photo clearly shows your face.</string>
+    <string name="photo_authentication_button">Take Photo</string>
+
+    <!--Checked In-->
+    <string name="checked_in_check_out">Check out</string>
+    <string name="checked_in_title">You are checked in</string>
+    <string name="checked_in_meeting_in_progress">Your meeting is in progress</string>
+    <string name="checked_in_meeting_is_over">Your meeting is over</string>
+    <string name="checked_in_checkout_error">We found an issue while doing the check out. Please try again later</string>
+    <string name="checked_in_meeting_ended_notification_title">Meeting Ended</string>
+    <string name="checked_in_meeting_ended_notification_description">Your meeting has ended. Don\'t forget to check out so you get credit for attending.</string>
+    <string name="checked_in_in_progress_virtual">Your virtual meeting is in progress. Please attend the full meeting video conference then come back here and check out to ensure you get credit.</string>
+    <string name="virtual_meeting_link_not_working">The link to this virtual meeting has changed or been deleted. Try your search again for a different virtual or in-person meeting.</string>
+
+    <!--Check Out Feedback-->
+    <string name="check_out_feedback_meeting_has_been_verified">Your meeting has been verified</string>
+    <string name="check_out_feedback_rate_meeting">Please rate your meeting</string>
+    <string name="check_out_feedback_edit_note">Edit your note</string>
+    <string name="check_out_feedback_share">Share with friends</string>
+
+    <!--Check Out Error-->
+    <string name="check_out_error_too_early_checkout_title">Are you sure you want to check out?</string>
+    <string name="check_out_error_too_early_checkout_description">If you check out now, you might not receive credit for attending the meeting.</string>
+    <string name="check_out_error_too_early_button">Yes, check out</string>
+    <string name="check_out_error_too_late_checkout_title">You can no longer check out</string>
+    <string name="check_out_error_too_late_checkout_description">You can only check out while you are at the meeting. Please remember to check out when your next meeting is over.</string>
+    <string name="check_out_error_too_far_checkout_title">You left before checking out</string>
+    <string name="check_out_error_too_far_checkout_description">Please add a note explaining why you left the meeting before checking out.</string>
+
+    <string name="check_out_automatic_notification_title">Left Meeting</string>
+    <string name="check_out_automatic_notification_content">You left the meeting %s without checking out, you will not get credit for this meeting.</string>
+    <string name="check_out_approaching_out_of_range_notification_title">Leaving Meeting Area</string>
+    <string name="check_out_approaching_out_of_range_notification_content">You\'re about to leave the meeting without checking out. Check out now to verify attendance.</string>
+
+    <!--Notes-->
+    <string name="add_notes_title">Add a Note</string>
+    <string name="add_notes_save">Save</string>
+
+    <!--Nearby Meetings-->
+    <string name="nearby_meetings_title">Search Meetings</string>
+    <string name="nearby_meetings_filter">Filter</string>
+    <string name="nearby_meetings_map">Map</string>
+    <string name="nearby_meetings_list">List</string>
+    <string name="nearby_meetings_empty_meetings_title">No search results</string>
+    <string name="nearby_meetings_empty_meetings_description">We couldn\'t find any scheduled Meetings that match your search.</string>
+    <string name="nearby_meetings_empty_meetings_button">Change filters</string>
+    <string name="nearby_meetings_current_location">Current Location</string>
+    <string name="nearby_meetings_search_error">We found an issue while doing the search. Please try again later</string>
+
+    <!--Filters-->
+    <string name="filters_title">Filter Meetings</string>
+    <string name="filters_reset">Reset</string>
+    <string name="filters_program">Program</string>
+    <string name="filters_day_of_week">Day of the week</string>
+    <string name="filters_time_of_day">Time of day</string>
+    <string name="filters_distance">Distance</string>
+    <string name="filters_apply">Apply filter</string>
+    <string name="filters_all">All</string>
+    <string name="filters_more">More</string>
+    <string name="filters_includes_virtual">Only meetings with virtual</string>
+
+    <!--SOS-->
+    <string name="sos_title">SOS</string>
+    <string name="sos_description">Your Support Team is there for you in times of need. Tap one of your support contacts to send them a message. Or, for emergencies, call 911 right now.</string>
+    <string name="sos_call_911">Call 911 now</string>
+    <string name="sos_message_all_contacts">Message All Contacts</string>
+    <string name="sos_message">Hi %s. I\'ve listed you as a member of my support team in the TBV app, and right now I could use some of your support. Please call me ASAP, thanks!</string>
+    <string name="sos_message_friends">Friends</string>
+
+    <!--More-->
+    <string name="more_title">More</string>
+    <string name="more_add_support">Manage support team</string>
+    <string name="more_invite_friends">Invite friends</string>
+    <string name="more_settings">Settings</string>
+    <string name="more_edit_profile"><u>Edit Profile</u></string>
+    <string name="more_terms_of_service">EULA</string>
+    <string name="more_contact_us">Contact us</string>
+    <string name="more_privacy_policy">Privacy policy</string>
+    <string name="more_log_out">Log out</string>
+    <string name="more_log_out_error">We found an issue while doing the log out. Please try again later</string>
+
+    <!--Edit Profile-->
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="edit_profile_email">Email</string>
+    <string name="edit_profile_password">Password</string>
+    <string name="edit_profile_basic_info">Basic info</string>
+    <string name="edit_profile_photo">Profile photo</string>
+    <string name="edit_profile_sobriety_date">Change clean/sober date</string>
+    <string name="edit_profile_footer">To view and edit more profile information, please visit https://app.TBV.com and log in.</string>
+
+    <!--Change Password-->
+    <string name="change_password_title">Edit Password</string>
+    <string name="change_password_old_password">Old password</string>
+    <string name="change_password_new_password">New password</string>
+    <string name="change_password_invalid">Invalid password</string>
+
+    <!--Change Email-->
+    <string name="change_email_title">Edit Email</string>
+    <string name="change_email_new_email">New email</string>
+    <string name="change_email_password">Password</string>
+    <string name="change_email_invalid">Invalid email</string>
+
+    <!--Change Basic Info-->
+    <string name="change_basic_info_title">Edit Basic Info</string>
+    <string name="change_basic_info_personal_information">Personal Information</string>
+    <string name="change_basic_info_first_name">First Name</string>
+    <string name="change_basic_info_last_name">Last Name</string>
+    <string name="change_basic_info_phone">Phone Number</string>
+    <string name="change_basic_info_home_address">Home Address</string>
+    <string name="change_basic_info_street_address">Street Address</string>
+    <string name="change_basic_info_city">City</string>
+    <string name="change_basic_info_state">State</string>
+    <string name="change_basic_info_zip">Zip</string>
+    <string name="change_basic_info_required_field">Required field</string>
+    <string name="home_org_name_format">Brought to you by %s</string>
+
+    <!--Menu-->
+    <string name="menu_home">Home</string>
+    <string name="menu_meetings">Meetings</string>
+    <string name="menu_search">Search</string>
+    <string name="menu_more">More</string>
+
+    <!--Week Days-->
+    <string name="monday">Mon</string>
+    <string name="tuesday">Tue</string>
+    <string name="wednesday">Wed</string>
+    <string name="thursday">Thu</string>
+    <string name="friday">Fri</string>
+    <string name="saturday">Sat</string>
+    <string name="sunday">Sun</string>
+
+    <!--Time of Day-->
+    <string name="morning">Morning</string>
+    <string name="afternoon">Afternoon</string>
+    <string name="evening">Evening</string>
+
+    <!--Distance-->
+    <string name="distance_1">&lt; 1 mile</string>
+    <string name="distance_5">&lt; 5 miles</string>
+    <string name="distance_10">&lt; 10 miles</string>
+
+    <!--Programs-->
+    <string name="alcoholics_anonymous">Alcoholics Anonymous</string>
+    <string name="narcotics_anonymous">Narcotics Anonymous</string>
+    <string name="smart_recovery">SMART Recovery</string>
+    <string name="life_ring">Life Ring</string>
+    <string name="y12">Y12SR</string>
+    <string name="refuge_recovery">Refuge Recovery</string>
+    <string name="celebrate_recovery">Celebrate Recovery</string>
+    <string name="unknown">Unknown</string>
+
+    <!--Date-->
+    <string name="date_today">Today</string>
+    <string name="date_every">Every</string>
+    <string name="date_at">at</string>
+
+    <!--Suggestion Types-->
+    <string name="suggestion_type_current_location">Current Location</string>
+    <string name="suggestion_type_recent_searches">Recent Searches</string>
+    <string name="suggestion_type_city">Cities</string>
+    <string name="suggestion_type_state">States</string>
+    <string name="suggestion_type_postal_code">Postal Codes</string>
+    <string name="suggestion_type_meeting">Meetings</string>
+
+    <!--Meeting Status-->
+    <string name="status_title">"Status: "</string>
+    <string name="status_title_verified">Verified</string>
+    <string name="status_title_unverified">Unverified</string>
+    <string name="status_title_pending">Pending</string>
+
+    <string name="status_reason_left_early">You left the meeting early.</string>
+    <string name="status_reason_arrived_late">You arrived at the meeting late.</string>
+    <string name="status_reason_no_biometrics_check_in">You did not check in with biometric verification.</string>
+    <string name="status_reason_no_biometrics_check_out">You did not check out with biometric verification.</string>
+    <string name="status_reason_no_location_check_in">You did not check in at the meeting location.</string>
+    <string name="status_reason_no_location_check_out">You did not check out at the meeting location.</string>
+    <string name="status_reason_duration_too_short">You did not spend enough time at the meeting.</string>
+    <string name="status_reason_invalid_location_check_in">You checked in outside of the meeting location.</string>
+    <string name="status_reason_invalid_location_check_out">You checked out outside of the meeting location.</string>
+    <string name="status_reason_invalid">You checked in to the meeting, but never checked out.</string>
+    <string name="status_reason_pending">The verification status of your attendance is still being processed.</string>
+    <string name="status_reason_verified">You have received credit for attending this meeting.</string>
+
+    <!--Email-->
+    <string name="send_email_title">Send email…</string>
+    <string name="send_email_error">THere are no email clients installed.</string>
+
+    <!--Create Meeting-->
+    <string name="create_meeting_title">Submit New Meeting</string>
+    <string name="create_meeting_section_basic_info">Basic Info</string>
+    <string name="create_meeting_section_location">Location</string>
+    <string name="create_meeting_field_name">Meeting Name</string>
+    <string name="create_meeting_field_program">Meeting Type</string>
+    <string name="create_meeting_field_start">Start Time</string>
+    <string name="create_meeting_field_end">End Time</string>
+    <string name="create_meeting_error">A problem occurred while trying to create this meeting.</string>
+    <string name="create_meeting_org_only_title">Allow only %@ memberes to view this meeting?</string>
+    <string name="create_meeting_org_only_hint">If you turn this on, only other members of the %s organization will be able to view and check into this meeting.</string>
+    <string name="background_permission_rationale_title">Background location permission</string>
+    <string name="background_permission_rationale_message">TBV app requires background location permission for geofencing functionality. Please make sure that \"Allow all the time\" and \"Use precise location\" options are turned on in the app settings.</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="warning">Warning</string>
+
+    <string-array name="programs_array">
+        <item>Select meeting type…</item>
+        <item>Alcoholics Anonymous</item>
+        <item>Narcotics Anonymous</item>
+        <item>SMART Recovery</item>
+        <item>Y12</item>
+        <item>Refuge Recovery</item>
+        <item>Celebrate Recovery</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,9 @@
+mutation CreateSupportContacts($input: [SupportContactAddInput]!) {
+    createSupportContacts(input: $input) {
+      id
+      firstName
+      lastName
+      phone
+      isEditable
+  }
+}

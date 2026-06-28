@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <ImageView
+        android:id="@+id/inviteSupportTeamImage"
+        android:layout_width="130dp"
+        android:layout_height="100dp"
+        app:layout_constraintBottom_toTopOf="@+id/inviteSupportTeamTitle"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:srcCompat="@drawable/ic_support"
+        tools:ignore="ContentDescription"/>
+
+    <TextView
+        android:id="@+id/inviteSupportTeamTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginTop="31dp"
+        android:gravity="center"
+        android:text="@string/invite_support_team_title"
+        android:textAppearance="@style/TbvTitle"
+        app:layout_constraintBottom_toTopOf="@id/inviteSupportTeamDescription"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/inviteSupportTeamImage"/>
+
+    <TextView
+        android:id="@+id/inviteSupportTeamDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/invite_support_team_description"
+        android:textAppearance="@style/TbvDescription"
+        app:layout_constraintBottom_toTopOf="@id/inviteContactsButton"
+        app:layout_constraintLeft_toLeftOf="@id/inviteSupportTeamTitle"
+        app:layout_constraintRight_toRightOf="@id/inviteSupportTeamTitle"
+        app:layout_constraintTop_toBottomOf="@id/inviteSupportTeamTitle"/>
+
+    <Button
+        android:id="@+id/inviteContactsButton"
+        style="@style/TbvRoundedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="16dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="31dp"
+        android:text="@string/invite_support_team_invite_contacts"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/inviteSupportTeamDescription"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

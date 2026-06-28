@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <TextView
+        android:id="@+id/sobrietyBirthdayTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="31dp"
+        android:layout_marginRight="24dp"
+        android:text="@string/sobriety_date_title"
+        android:textAppearance="@style/TbvTitle"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/sobrietyBirthdayDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/sobriety_date_description"
+        android:textAppearance="@style/TbvDescription"
+        app:layout_constraintLeft_toLeftOf="@id/sobrietyBirthdayTitle"
+        app:layout_constraintRight_toRightOf="@id/sobrietyBirthdayTitle"
+        app:layout_constraintTop_toBottomOf="@id/sobrietyBirthdayTitle" />
+
+    <RadioGroup
+        android:id="@+id/sobrietyTypeRadioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintLeft_toLeftOf="@id/sobrietyBirthdayDescription"
+        app:layout_constraintTop_toBottomOf="@id/sobrietyBirthdayDescription">
+
+        <RadioButton
+            android:id="@+id/soberRadioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sobriety_date_option_sober" />
+
+        <RadioButton
+            android:id="@+id/cleanRadioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sobriety_date_option_clean" />
+
+        <RadioButton
+            android:id="@+id/cleanAndSoberRadioButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sobriety_date_option_clean_andsober" />
+
+    </RadioGroup>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/dateTextInputLayout"
+        style="@style/TbvTextInputLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintLeft_toLeftOf="@id/sobrietyBirthdayDescription"
+        app:layout_constraintRight_toRightOf="@id/sobrietyBirthdayDescription"
+        app:layout_constraintTop_toBottomOf="@id/sobrietyTypeRadioGroup">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/dateTextInputEditText"
+            style="@style/TbvEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusableInTouchMode="false"
+            android:hint="@string/sobriety_date_hint"
+            android:imeOptions="actionDone"
+            android:inputType="date" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <ImageView
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="42dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dateTextInputLayout"
+        app:srcCompat="@drawable/ic_gift"
+        tools:ignore="ContentDescription" />
+
+    <ImageView
+        android:id="@+id/sobrietyBirthdayNextButton"
+        android:layout_width="@dimen/next_button_size"
+        android:layout_height="@dimen/next_button_size"
+        android:layout_marginTop="30dp"
+        app:layout_constraintRight_toRightOf="@id/dateTextInputLayout"
+        app:layout_constraintTop_toBottomOf="@id/dateTextInputLayout"
+        app:srcCompat="@drawable/ic_next_disabled"
+        tools:ignore="ContentDescription" />
+
+    <Button
+        android:id="@+id/sobrietyBirthdaySkipButton"
+        style="@style/TbvBorderlessButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/global_skip"
+        app:layout_constraintLeft_toLeftOf="@id/sobrietyBirthdayNextButton"
+        app:layout_constraintRight_toRightOf="@id/sobrietyBirthdayNextButton"
+        app:layout_constraintTop_toBottomOf="@id/sobrietyBirthdayNextButton" />
+</androidx.constraintlayout.widget.ConstraintLayout>
